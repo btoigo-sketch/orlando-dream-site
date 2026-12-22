@@ -850,6 +850,11 @@ img { display: block; }
   .header-nav a { font-size: .8rem !important; }
 }
 
+@media (min-width: 641px) and (max-width: 1060px) {
+  .header-nav { gap: 5px !important; }
+  .header-nav a { font-size: .73rem !important; }
+}
+
 /* ===== 5 CARDS (OUTROS PARQUES): 3 em cima + 2 centralizados ===== */
 .cards-grid-5 { grid-template-columns: repeat(6, 1fr); }
 .cards-grid-5 > * { grid-column: span 2; }
