@@ -119,6 +119,7 @@
     .cotacao-table tr:last-child td { border-bottom: none; }
     .badge-disney    { background: rgba(30,58,95,.4); color: #7BB3F0; padding: 2px 10px; border-radius: 50px; font-size: .72rem; font-weight: 800; }
     .badge-universal { background: rgba(107,47,160,.4); color: #C59BE8; padding: 2px 10px; border-radius: 50px; font-size: .72rem; font-weight: 800; }
+    .badge-outros { background: rgba(0,112,138,.4); color: #7FD6E8; padding: 2px 10px; border-radius: 50px; font-size: .72rem; font-weight: 800; }
     .no-data { color: rgba(255,255,255,.3); font-style: italic; text-align: center; padding: 24px; }
 
     .last-update { color: rgba(255,255,255,.3); font-size: .8rem; margin-top: 12px; }
@@ -248,6 +249,11 @@
       ioa:          { nome: 'Islands of Adventure',            parque: 'Universal' },
       usf:          { nome: 'Studios Florida',                 parque: 'Universal' },
       universal_all:{ nome: 'Universal 3-Park',               parque: 'Universal' },
+      seaworld:     { nome: 'SeaWorld Orlando — 1 dia',        parque: 'Outros' },
+      busch:        { nome: 'Busch Gardens Tampa Bay — 1 dia', parque: 'Outros' },
+      sw_bg_2p:     { nome: 'SeaWorld/Busch Gardens — 2 parques com refeições', parque: 'Outros' },
+      kennedy:      { nome: 'Kennedy Space Center — 1 dia',    parque: 'Outros' },
+      legoland:     { nome: 'Legoland Florida + Sea Life — 1 dia', parque: 'Outros' },
     };
 
     // ── Carrega config em vigor (GitHub) ─────────────────────────────────────
@@ -355,6 +361,8 @@
           const meta = NOMES[chave] || { nome: chave, parque: '—' };
           const badge = meta.parque === 'Disney'
             ? `<span class="badge-disney">Disney</span>`
+            : meta.parque === 'Outros'
+            ? `<span class="badge-outros">Outros</span>`
             : `<span class="badge-universal">Universal</span>`;
           const pts   = parseInt(info.pontos, 10) || 0;
           const preco = pts ? calcularPreco(pts, config).toLocaleString('pt-BR', {style:'currency',currency:'BRL'}) : '—';

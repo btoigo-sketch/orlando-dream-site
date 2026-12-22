@@ -79,10 +79,11 @@
 
       <button class="mobile-menu-btn" onclick="document.querySelector('.header-nav').classList.toggle('mobile-open')" aria-label="Abrir menu">☰</button>
 
-      <nav class="header-nav" style="display:flex;gap:16px;flex:1;justify-content:center;flex-wrap:nowrap;">
+      <nav class="header-nav" style="display:flex;gap:12px;flex:1;justify-content:center;flex-wrap:nowrap;">
         <a href="#ingressos"                       style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎟️ Combos</a>
         <a href="#ingressos-individuais"           style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🏰 Disney</a>
         <a href="#ingressos-individuais-universal" style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎢 Universal</a>
+        <a href="#outros-parques"                  style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎡 + Parques</a>
         <a href="sobre-orlando.html"               style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🌴 Sobre Orlando</a>
         <a href="dicas-viagem.html"                style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🧳 Dicas de Viagem</a>
         <a href="#aluguel-carro"                   style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🚗 Aluguel de carro</a>
@@ -102,7 +103,7 @@
         <a href="#ingressos" class="btn btn-ghost btn-lg">Ver preços de referência</a>
       </div>
     </div>
-    <!-- Mosaico visual dos parques (os 7 parques de Orlando) -->
+    <!-- Mosaico visual dos parques (9 parques, grade 3 x 3) -->
     <div class="hero-visual">
       <div class="hero-park-grid">
         <div class="hero-park-thumb badge-d">
@@ -132,6 +133,14 @@
         <div class="hero-park-thumb badge-u">
           <img data-wiki="Universal Studios Florida" alt="Universal Studios Florida" class="hero-thumb-img" />
           <div class="hero-park-thumb-tag">Universal Studios Florida</div>
+        </div>
+        <div class="hero-park-thumb badge-o">
+          <img data-wiki="SeaWorld Orlando" alt="SeaWorld Orlando" class="hero-thumb-img" />
+          <div class="hero-park-thumb-tag">SeaWorld</div>
+        </div>
+        <div class="hero-park-thumb badge-o">
+          <img data-wiki="Rocket garden" alt="Kennedy Space Center" class="hero-thumb-img" />
+          <div class="hero-park-thumb-tag">Kennedy Space Center</div>
         </div>
       </div>
     </div>
@@ -450,6 +459,132 @@
     </div>
   </section>
 
+  <!-- ===== OUTROS PARQUES ===== -->
+  <section id="outros-parques" class="section section-white">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag section-tag-cyan">🎡 Outros parques</div>
+        <h2>SeaWorld, Busch Gardens, Kennedy e Legoland</h2>
+        <p>Complete o roteiro além da Disney e da Universal. Veja os preços estimados por data e solicite sua cotação personalizada.</p>
+      </div>
+
+      <div class="cards-grid cards-grid-5">
+
+        <!-- SeaWorld Orlando -->
+        <div class="product-card product-card-featured" data-parque="outros">
+          <div class="card-photo-wrap" style="background:linear-gradient(to bottom,#0a5c8a,#06263f)">
+            <img data-wiki="SeaWorld Orlando" alt="SeaWorld Orlando" class="card-photo-img" />
+            <span class="card-park-badge badge-outros">SeaWorld</span>
+            <span class="combo-flag" style="background:#00708A;color:white;">1 DIA</span>
+          </div>
+          <div class="card-body">
+            <h3>SeaWorld Orlando</h3>
+            <p class="card-desc">Montanhas-russas como Mako, Manta e Pipeline, shows e encontros com animais marinhos. Um dia de visita ao parque.</p>
+            <div class="card-price-row">
+              <div class="price-block">
+                <div class="price-from">Estimativa a partir de</div>
+                <div class="price-val price-val-outros" id="preco-seaworld">…</div>
+                <div class="price-pts" id="pontos-seaworld"></div>
+              </div>
+            </div>
+            <button class="btn btn-outros btn-block card-add-btn" id="btn-seaworld">📅 Ver preços por data</button>
+          </div>
+        </div>
+
+        <!-- Busch Gardens Tampa Bay -->
+        <div class="product-card product-card-featured" data-parque="outros">
+          <div class="card-photo-wrap" style="background:linear-gradient(to bottom,#8a5a14,#3b2407)">
+            <img data-wiki="Busch Gardens Tampa Bay" alt="Busch Gardens Tampa Bay" class="card-photo-img" />
+            <span class="card-park-badge badge-outros">Busch Gardens</span>
+            <span class="combo-flag" style="background:#00708A;color:white;">1 DIA</span>
+          </div>
+          <div class="card-body">
+            <h3>Busch Gardens Tampa Bay</h3>
+            <p class="card-desc">Montanhas-russas radicais e um dos grandes zoológicos dos EUA, em Tampa, a cerca de 1h de Orlando. Um dia de visita ao parque.</p>
+            <div class="card-price-row">
+              <div class="price-block">
+                <div class="price-from">Estimativa a partir de</div>
+                <div class="price-val price-val-outros" id="preco-busch">…</div>
+                <div class="price-pts" id="pontos-busch"></div>
+              </div>
+            </div>
+            <button class="btn btn-outros btn-block card-add-btn" id="btn-busch">📅 Ver preços por data</button>
+          </div>
+        </div>
+
+        <!-- 2 Parques com refeições -->
+        <div class="product-card product-card-featured" data-parque="outros">
+          <div class="card-photo-wrap" style="background:linear-gradient(to bottom,#0b7285,#0d1f3c)">
+            <img data-wiki="Manta (SeaWorld Orlando)" alt="2 Parques com refeições" class="card-photo-img" />
+            <span class="card-park-badge badge-outros">SeaWorld / Busch Gardens</span>
+            <span class="combo-flag">✨ 2 VISITAS</span>
+          </div>
+          <div class="card-body">
+            <h3>2 Parques com refeições</h3>
+            <p class="card-desc"><strong>Duas visitas com plano de refeições incluído.</strong> Você escolhe entre SeaWorld, Busch Gardens, Aquatica e Adventure Island, com até 14 dias entre a primeira e a segunda visita.</p>
+            <div class="card-parques-incluidos">
+              <span class="parque-chip">🐬 SeaWorld</span>
+              <span class="parque-chip">🦒 Busch Gardens</span>
+              <span class="parque-chip">🍽️ All-Day Dining</span>
+            </div>
+            <div class="card-price-row">
+              <div class="price-block">
+                <div class="price-from">Estimativa a partir de</div>
+                <div class="price-val price-val-outros" id="preco-sw_bg_2p">…</div>
+                <div class="price-pts" id="pontos-sw_bg_2p"></div>
+              </div>
+            </div>
+            <button class="btn btn-outros btn-block card-add-btn" id="btn-sw_bg_2p">📅 Ver preços por data</button>
+          </div>
+        </div>
+
+        <!-- Kennedy Space Center -->
+        <div class="product-card product-card-featured" data-parque="outros">
+          <div class="card-photo-wrap" style="background:linear-gradient(to bottom,#1b2f55,#070d1c)">
+            <img data-wiki="Rocket garden" alt="Kennedy Space Center" class="card-photo-img" />
+            <span class="card-park-badge badge-outros">NASA</span>
+            <span class="combo-flag" style="background:#00708A;color:white;">1 DIA</span>
+          </div>
+          <div class="card-body">
+            <h3>Kennedy Space Center</h3>
+            <p class="card-desc">O centro de visitantes da NASA: ônibus espacial Atlantis, foguete Saturn V e Rocket Garden, a cerca de 1h de Orlando.</p>
+            <div class="card-price-row">
+              <div class="price-block">
+                <div class="price-from">Estimativa a partir de</div>
+                <div class="price-val price-val-outros" id="preco-kennedy">…</div>
+                <div class="price-pts" id="pontos-kennedy"></div>
+              </div>
+            </div>
+            <button class="btn btn-outros btn-block card-add-btn" id="btn-kennedy">📅 Ver preços por data</button>
+          </div>
+        </div>
+
+        <!-- Legoland Florida + Sea Life -->
+        <div class="product-card product-card-featured" data-parque="outros">
+          <div class="card-photo-wrap" style="background:linear-gradient(to bottom,#b8860b,#5c2a00)">
+            <img data-wiki="Legoland Florida" alt="Legoland Florida + Sea Life" class="card-photo-img" />
+            <span class="card-park-badge badge-outros">Legoland</span>
+            <span class="combo-flag" style="background:#00708A;color:white;">1 DIA</span>
+          </div>
+          <div class="card-body">
+            <h3>Legoland Florida + Sea Life</h3>
+            <p class="card-desc">Mais de 50 atrações pensadas para crianças de 2 a 12 anos, com entrada no aquário Sea Life no mesmo dia.</p>
+            <div class="card-price-row">
+              <div class="price-block">
+                <div class="price-from">Estimativa a partir de</div>
+                <div class="price-val price-val-outros" id="preco-legoland">…</div>
+                <div class="price-pts" id="pontos-legoland"></div>
+              </div>
+            </div>
+            <button class="btn btn-outros btn-block card-add-btn" id="btn-legoland">📅 Ver preços por data</button>
+          </div>
+        </div>
+
+      </div>
+      <p class="price-note">* Preços estimados de referência. Os valores reais são confirmados pela agência no momento da cotação, podendo variar conforme disponibilidade e data.</p>
+    </div>
+  </section>
+
   <!-- ===== FORMULÁRIO DE COTAÇÃO ===== -->
   <section id="cotacao" class="section section-cotacao">
     <div class="container">
@@ -524,6 +659,13 @@
                         <option value="Islands of Adventure — 1 dia">⚡ Islands of Adventure — 1 dia</option>
                         <option value="Universal Studios Florida — 1 dia">🎥 Universal Studios Florida — 1 dia</option>
                         <option value="Universal 2 Parques — Parque a Parque">🎡 Universal 2 Parques — Parque a Parque</option>
+                      </optgroup>
+                      <optgroup label="Outros parques">
+                        <option value="SeaWorld Orlando — 1 dia">🐬 SeaWorld Orlando — 1 dia</option>
+                        <option value="Busch Gardens Tampa Bay — 1 dia">🦒 Busch Gardens Tampa Bay — 1 dia</option>
+                        <option value="SeaWorld/Busch Gardens — 2 parques com refeições">🍽️ SeaWorld/Busch Gardens — 2 parques com refeições</option>
+                        <option value="Kennedy Space Center — 1 dia">🚀 Kennedy Space Center — 1 dia</option>
+                        <option value="Legoland Florida + Sea Life — 1 dia">🧱 Legoland Florida + Sea Life — 1 dia</option>
                       </optgroup>
                     </select>
                   </div>
@@ -655,7 +797,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span class="footer-copy">© 2026 Orlando Dream Viagens. Todos os direitos reservados. Não somos afiliados à The Walt Disney Company ou NBCUniversal.</span>
+        <span class="footer-copy">© 2026 Orlando Dream Viagens. Todos os direitos reservados. Não somos afiliados à The Walt Disney Company, à NBCUniversal nem aos demais parques citados.</span>
         <a href="admin.html" class="footer-admin">⚙️ Painel admin</a>
       </div>
     </div>

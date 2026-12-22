@@ -46,6 +46,12 @@ const PRODUTOS = [
   { id: 'ioa',  nome: 'Islands of Adventure — 1 dia',      parque: 'universal', emoji: '⚡', pontos_key: 'ioa', form_value: 'Islands of Adventure — 1 dia'      },
   { id: 'usf',     nome: 'Universal Studios Florida — 1 dia',  parque: 'universal', emoji: '🎥', pontos_key: 'usf',    form_value: 'Universal Studios Florida — 1 dia'  },
   { id: 'u2park',  nome: 'Universal 2 Parques — Parque a Parque', parque: 'universal', emoji: '🎡', pontos_key: 'u2park', form_value: 'Universal 2 Parques — Parque a Parque' },
+  // Outros parques
+  { id: 'seaworld', nome: 'SeaWorld Orlando — 1 dia',        parque: 'outros', emoji: '🐬', pontos_key: 'seaworld', form_value: 'SeaWorld Orlando — 1 dia'        },
+  { id: 'busch',    nome: 'Busch Gardens Tampa Bay — 1 dia', parque: 'outros', emoji: '🦒', pontos_key: 'busch',    form_value: 'Busch Gardens Tampa Bay — 1 dia' },
+  { id: 'sw_bg_2p', nome: 'SeaWorld/Busch Gardens — 2 parques com refeições', parque: 'outros', emoji: '🍽️', pontos_key: 'sw_bg_2p', form_value: 'SeaWorld/Busch Gardens — 2 parques com refeições' },
+  { id: 'kennedy',  nome: 'Kennedy Space Center — 1 dia',    parque: 'outros', emoji: '🚀', pontos_key: 'kennedy',  form_value: 'Kennedy Space Center — 1 dia'    },
+  { id: 'legoland', nome: 'Legoland Florida + Sea Life — 1 dia', parque: 'outros', emoji: '🧱', pontos_key: 'legoland', form_value: 'Legoland Florida + Sea Life — 1 dia' },
 ];
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
@@ -264,7 +270,7 @@ async function abrirCalendario(prodId) {
   const modal = document.getElementById('cal-modal');
   if (modal) {
     modal.className = 'cal-modal open ' +
-      (prod?.parque === 'disney' ? 'cal-tema-disney' : 'cal-tema-universal');
+      ({ disney: 'cal-tema-disney', outros: 'cal-tema-outros' }[prod?.parque] || 'cal-tema-universal');
   }
   document.getElementById('cal-overlay')?.classList.add('open');
   document.body.style.overflow = 'hidden';
@@ -309,7 +315,8 @@ function renderizarCalendario() {
   const prodAtual  = PRODUTOS.find(p => p.id === _calProdId);
   const chave      = prodAtual?.pontos_key;
   const pontosBase = parseInt(_calCotacoes?.[chave]?.pontos_base || _calCotacoes?.[chave]?.pontos || 0);
-  const nomeParque = prodAtual?.parque === 'universal' ? 'a Universal' : 'a Disney';
+  const nomeParque = prodAtual?.parque === 'universal' ? 'A Universal'
+                   : prodAtual?.parque === 'outros'    ? 'O parque' : 'A Disney';
 
   const primeiroDia = new Date(ano, mes, 1).getDay();
   const diasNoMes   = new Date(ano, mes + 1, 0).getDate();
