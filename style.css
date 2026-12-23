@@ -829,6 +829,13 @@ img { display: block; }
 .hero-park-thumb.badge-u .hero-park-thumb-tag { color: #D2AEF7; }
 .hero-park-thumb.badge-o .hero-park-thumb-tag { color: #FFD98A; }
 @media (max-width: 900px) { .hero-visual { display: none; } }
+/* Topo: texto e mosaico na mesma largura das outras seções, em qualquer monitor */
+@media (min-width: 901px) {
+  .hero { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 40px; padding-inline: max(20px, calc((100% - 1160px) / 2)); }
+  .hero-content { margin: 0; padding: 32px 0; max-width: none; }
+  .hero-visual { position: relative; z-index: 1; inset: auto; width: auto; padding: 0; overflow: visible; }
+  .hero-park-grid { padding: 10px 0; }
+}
 
 /* ===== GRID 2 COLUNAS PARA COMBOS ===== */
 .cards-grid-2 {
