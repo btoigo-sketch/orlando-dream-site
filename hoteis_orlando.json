@@ -1,0 +1,5081 @@
+{
+ "_atualizado": "2026-12-23 12:28",
+ "_nota": "Gerado por coletar_hoteis_orlando.py. Pontos = total da estadia. Não editar manualmente.",
+ "_adultos": 1,
+ "_criancas": 0,
+ "_noites": 7,
+ "hoteis": {
+  "JP04260Q": {
+   "nome": "Endless Summer Resort: Dockside Inn and Suites",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 278597,
+     "quarto": "Pool View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 349207,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 332695,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 355884,
+     "quarto": "Pool View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 367475,
+     "quarto": "Pool View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 402256,
+     "quarto": "Pool View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 367816,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 324969,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 360096,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 357635,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 489371,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 464781,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 408575,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 357984,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 391007,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 305638,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 345689,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 336203,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 305292,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 318641,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 334444,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 323556,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 375200,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 404011,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 421572,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 467594,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 340427,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 313022,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 314426,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 302836,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 287727,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 290537,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 301080,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 289832,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 324960,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 333397,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 370981,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 359387,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 382932,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 392061,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 398387,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 391709,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 366421,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 364311,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 353773,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 325314,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 328832,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 357984,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 326012,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 311608,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-01-04",
+    "saida": "2027-01-11",
+    "pontos": 278597,
+    "quarto": "Pool View 2 Queen Beds"
+   }
+  },
+  "JP25059W": {
+   "nome": "Terra Luna Resort",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 292506,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 338360,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 317653,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 458912,
+     "quarto": "Pool View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 320980,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 405292,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 397526,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 335403,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 400116,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 374600,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 548772,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 593147,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 529912,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 372383,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 399005,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 378667,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 376448,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 347235,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 343537,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 331334,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 357589,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 348345,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 407881,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 699097,
+     "quarto": "2 Queen Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 728927,
+     "quarto": "2 Queen Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 485538,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 350934,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 350193,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 377189,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 352781,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 348345,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 355740,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 342058,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 352783,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 376079,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 385694,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 401596,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 390501,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 435986,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 440794,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 386803,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 401965,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 398267,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 426000,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 431178,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 411580,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 407511,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 391980,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 376448,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 357220,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-01-04",
+    "saida": "2027-01-11",
+    "pontos": 292506,
+    "quarto": "Standard 2 Queen Beds"
+   }
+  },
+  "JP02868D": {
+   "nome": "Endless Summer Resort: Surfside Inn and Suites",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 299162,
+     "quarto": "Pool View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 327267,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 343167,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 350934,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 362396,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 424152,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 356849,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 369052,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 422303,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 386434,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 521039,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 512901,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 453734,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 405292,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 430439,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 386803,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 398638,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 404554,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 363876,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 388653,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 395310,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 390132,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 423041,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 486646,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 542485,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 440053,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 437094,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 373491,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 406403,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 373121,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 350193,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 355372,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 374230,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 353521,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 387912,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 373492,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 388282,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 378668,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 403444,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 386804,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 381996,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 378668,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 384216,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 384585,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 394938,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 369792,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 359068,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 404923,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 369053,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 329116,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-01-04",
+    "saida": "2027-01-11",
+    "pontos": 299162,
+    "quarto": "Pool View 2 Queen Beds"
+   }
+  },
+  "JP02668N": {
+   "nome": "Aventura Hotel",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 538049,
+     "quarto": "Skyline View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 359809,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 572808,
+     "quarto": "Deluxe 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 349824,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 360179,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 506614,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 512902,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 442271,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 512163,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 461871,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 727751,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 750311,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 585751,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 631237,
+     "quarto": "Skyline View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 537308,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 505506,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 464090,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 434876,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 501069,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 419344,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 416756,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 538787,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 487756,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 504766,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 533612,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 478141,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 449298,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 501808,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 559126,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 433396,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 417866,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 428960,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 398638,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 427480,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 458913,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 513642,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 549880,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 482948,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 536938,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 530283,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 532501,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 552471,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 539898,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 621251,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 684855,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 684486,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 638632,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 651945,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 681157,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 506987,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-01-25",
+    "saida": "2027-02-01",
+    "pontos": 349824,
+    "quarto": "Standard 2 Queen Beds"
+   }
+  },
+  "JP786148": {
+   "nome": "Cabana Bay Beach Resort",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 337989,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 355371,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 350933,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 355001,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 350192,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 489235,
+     "quarto": "Poolside 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 445231,
+     "quarto": "Poolside 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 384954,
+     "quarto": "Poolside 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 458912,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 465198,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 411580,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 505506,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 556539,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 469639,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 503659,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 438575,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 528065,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 361287,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 359068,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 372012,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 367203,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 447079,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 461871,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 462242,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 478141,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 462611,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 447819,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 441904,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 493303,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 428959,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 383845,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 386804,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 383476,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 390871,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 408622,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 358329,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 383475,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 374231,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 397897,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 418605,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 415279,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 410100,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 401227,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 345386,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 346496,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 349455,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 337991,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 442271,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 354631,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 352412,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-01-04",
+    "saida": "2027-01-11",
+    "pontos": 337989,
+    "quarto": "Standard 2 Queen Beds"
+   }
+  },
+  "JP071620": {
+   "nome": "Loews Sapphire Falls Resort",
+   "por_data": {
+    "2027-01-11": {
+     "pontos": 471487,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 795053,
+     "quarto": "Lagoon View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 814284,
+     "quarto": "Lagoon View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 587599,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 925221,
+     "quarto": "Lagoon View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 927808,
+     "quarto": "Pool View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 898966,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 729601,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 795794,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 864576,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 1321638,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 1155971,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 1052059,
+     "quarto": "Pool View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 1141921,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 949257,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 876778,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 508465,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 729231,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 801711,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 561715,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 745500,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 702236,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 1091258,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 680047,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 663776,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 619403,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 920413,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 638632,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 641591,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 610158,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 600543,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 583532,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 572439,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 603500,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 643069,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 639373,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 774715,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 717397,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 881585,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 1165956,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 856809,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 982908,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 998440,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 724054,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 696689,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 691883,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 696689,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 605350,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 614965,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-01-11",
+    "saida": "2027-01-18",
+    "pontos": 471487,
+    "quarto": "Standard 2 Queen Beds"
+   }
+  },
+  "JP36084V": {
+   "nome": "Helios Grand Hotel",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 1007880,
+     "quarto": "Pool View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 880890,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 819116,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 936894,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 923089,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 1246898,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 986009,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 953780,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 898531,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 1037029,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 1007496,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 1212368,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 1122971,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 1053912,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 974116,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 1110313,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 1018234,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 934974,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 764254,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 862470,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 940735,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 894311,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 887789,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 859403,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 887022,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 878578,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 870914,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 848271,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 827938,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 822575,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 797240,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 796479,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 778068,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 752741,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 786885,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 802615,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 844046,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 935752,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 1013245,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 1061966,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 1147150,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 1194332,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 1124127,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 1143689,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 1185892,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 1199701,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 1282189,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 1317870,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 1198559,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 1113765,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-08-23",
+    "saida": "2027-08-30",
+    "pontos": 752741,
+    "quarto": "Standard 2 Queen Beds"
+   }
+  },
+  "JP699316": {
+   "nome": "Loews Royal Pacific Resort",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 1233084,
+     "quarto": "Water View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 959534,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 1099188,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 1007874,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 1109928,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 1468269,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 1341659,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 1504327,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 1190497,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 1243062,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 1337058,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 1732608,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 1490904,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 1561876,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 1350866,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 1288327,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 1301764,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 1212366,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 2049503,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 994442,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 1031666,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 982168,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 1103785,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 1023606,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 1071182,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 995601,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 948788,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 1016699,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 1000970,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 987156,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 956845,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 994831,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 971043,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 942267,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 833311,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 800319,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 895084,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 833315,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 1106094,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 1002117,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 1248431,
+     "quarto": "Standard 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 1015167,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 1122587,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 1062744,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 1032044,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 1335905,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 992531,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 906974,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 871675,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 1041254,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-09-06",
+    "saida": "2027-09-13",
+    "pontos": 800319,
+    "quarto": "Standard 2 Queen Beds"
+   }
+  },
+  "JP048079": {
+   "nome": "Hard Rock Hotel",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 1114147,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 1206226,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 1082304,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 1103021,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 1167480,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 1457525,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 1385013,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 1357007,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 1422229,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 1415322,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 1667773,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 2809928,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 2337259,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 1293319,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 1566868,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 1413402,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 1364677,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 1187047,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 1147913,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 1203161,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 1136018,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 1191651,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 1433351,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 1162486,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 1297927,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 1338205,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 1194717,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 1222725,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 1240760,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 1193948,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 1061972,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 1096117,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 1067344,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 1025521,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 1071950,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 995986,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 972193,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 1012098,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 1108394,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 1227329,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 1272600,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 1317870,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 1371971,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 1336289,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 1308284,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 1290251,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 1281811,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 1279889,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 1250350,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 1289487,
+     "quarto": "Standard 2 Queen Beds",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-09-13",
+    "saida": "2027-09-20",
+    "pontos": 972193,
+    "quarto": "Standard 2 Queen Beds"
+   }
+  },
+  "JP780689": {
+   "nome": "Loews Portofino Bay Hotel",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 1129113,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 1171696,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 974876,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 1232318,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 1313658,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 1651658,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 1606377,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 1651270,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 1521597,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 1837723,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 2148110,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 3047028,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 2273183,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 1536561,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 1707665,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 1431052,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 1483998,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 1602548,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 1392304,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 1366980,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 1241144,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 1283730,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 1343575,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 1276051,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 1280653,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 1253801,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 1107630,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 1178216,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 1143693,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 1105322,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 1142544,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 1141778,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 1068109,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 1045855,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 951480,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 908896,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 1071941,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 979872,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 1185126,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 1268380,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 1537716,
+     "quarto": "Garden View 1 King Bed",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 1262627,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 1189348,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 1594492,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 1523126,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 1413782,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 1426450,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 1341274,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 1328225,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 1363913,
+     "quarto": "Garden View 2 Queen Beds",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-09-06",
+    "saida": "2027-09-13",
+    "pontos": 908896,
+    "quarto": "Garden View 2 Queen Beds"
+   }
+  },
+  "JP224411": {
+   "nome": "Disney's All-Star Movies Resort",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 669223,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 636576,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 688608,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 796998,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 697432,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 810986,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 763654,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 649739,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 649739,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 670612,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 652540,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 562272,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 751762,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 736830,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 980746,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-12-20": {
+     "pontos": 1052092,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    },
+    "2027-12-27": {
+     "pontos": 851850,
+     "quarto": "Preferred Room",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-07-05",
+    "saida": "2027-07-12",
+    "pontos": 562272,
+    "quarto": "Standard Room"
+   }
+  },
+  "JP035701": {
+   "nome": "Disney's All-Star Music Resort",
+   "por_data": {
+    "2027-01-11": {
+     "pontos": 1231640,
+     "quarto": "Family Suite",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 579131,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 620055,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 673414,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 620055,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 720982,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 630886,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 696261,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 685431,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 709789,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 557473,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 659423,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 1422841,
+     "quarto": "Family Suite",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 543848,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 543848,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 591148,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 562272,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 562272,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 562272,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 576714,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 571894,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 562272,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 562272,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 562272,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 559066,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 526983,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 520968,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 463613,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 463613,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 486888,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 547851,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 547851,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 547851,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 587155,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 547851,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 549856,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 624455,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 631920,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 537013,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 537013,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 567493,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 642908,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 642908,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 682206,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 705477,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-20": {
+     "pontos": 775256,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-27": {
+     "pontos": 735543,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-08-16",
+    "saida": "2027-08-23",
+    "pontos": 463613,
+    "quarto": "Standard Room"
+   }
+  },
+  "JP126164": {
+   "nome": "Disney's Pop Century Resort",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 743294,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 697528,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 857926,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 781927,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 865322,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 909236,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 781927,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 793037,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 876511,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 865401,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 772785,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 716761,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 852380,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 799225,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 799225,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 687321,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 687321,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 729463,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 699242,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 699242,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 699242,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 716335,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 707995,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 699242,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 699242,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 699242,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 700043,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 689317,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 682554,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 616178,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 616178,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 647188,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 684929,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 684929,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 796452,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 861161,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 796452,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 803849,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 822333,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 813089,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 822333,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 822333,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 742167,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 826857,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 808964,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 846740,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 912727,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-20": {
+     "pontos": 1004545,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-27": {
+     "pontos": 952457,
+     "quarto": "Standard Room",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-08-16",
+    "saida": "2027-08-23",
+    "pontos": 616178,
+    "quarto": "Standard Room"
+   }
+  },
+  "JP156766": {
+   "nome": "Disney's Art of Animation Resort",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 861161,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 1768533,
+     "quarto": "The Lion King Family Suites",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 820488,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true,
+     "suspeito": true
+    },
+    "2027-01-25": {
+     "pontos": 820488,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 1952043,
+     "quarto": "The Lion King Family Suites",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 2114299,
+     "quarto": "The Lion King Family Suites",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 1019252,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 1001687,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 1019252,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 876566,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 904393,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 993423,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 965596,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 873386,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 862238,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 855878,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 847929,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 847929,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 847929,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 847929,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 885290,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 848717,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 848717,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 848717,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 862634,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 863821,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 848717,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 848717,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 848717,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 847529,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 811770,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 800237,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 732228,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 732228,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 760472,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 952687,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 952687,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 952687,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 1991796,
+     "quarto": "Cars Family Suites",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 1888723,
+     "quarto": "Cars Family Suites",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 1893346,
+     "quarto": "Cars Family Suites",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 964233,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true,
+     "suspeito": true
+    },
+    "2027-10-25": {
+     "pontos": 1877160,
+     "quarto": "Cars Family Suites",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 964233,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 964233,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 993815,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 1098744,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 1068698,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 956438,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 1020841,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-20": {
+     "pontos": 1115038,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-27": {
+     "pontos": 1056207,
+     "quarto": "The Little Mermaid Standard Room",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-08-16",
+    "saida": "2027-08-23",
+    "pontos": 732228,
+    "quarto": "The Little Mermaid Standard Room"
+   }
+  },
+  "JP335178": {
+   "nome": "Disney's Port Orleans Resort: Riverside",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 1027576,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 1107072,
+     "quarto": "Standard Location - 5th Sleeper",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 1107072,
+     "quarto": "Standard Location - 5th Sleeper",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 1291969,
+     "quarto": "Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 1370093,
+     "quarto": "Royal Guest Room",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 1472240,
+     "quarto": "Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 986289,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 1152836,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 986289,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 986289,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 1032006,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 1129787,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 1084071,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 984301,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 979126,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 978330,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 991844,
+     "quarto": "Standard Location - 5th Sleeper",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 896437,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 896437,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 896437,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 943328,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 870572,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 870572,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 870572,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 871760,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 868781,
+     "quarto": "King Bed",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 852884,
+     "quarto": "King Bed",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 856053,
+     "quarto": "King Bed",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 857651,
+     "quarto": "King Bed",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 879316,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 935372,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 927027,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 943342,
+     "quarto": "King Bed",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 874937,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 919864,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 934997,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 934997,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 934997,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 965212,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 934997,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 954477,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 1071355,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 1044315,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 1071355,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 1071355,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 1065792,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 1101566,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 1183441,
+     "quarto": "Standard Location - 5th Sleeper",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 1081279,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 1168743,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-20": {
+     "pontos": 1221215,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-27": {
+     "pontos": 1170736,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-07-05",
+    "saida": "2027-07-12",
+    "pontos": 852884,
+    "quarto": "King Bed"
+   }
+  },
+  "JP134667": {
+   "nome": "Disney's Coronado Springs Resort",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 823679,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 801028,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 1341422,
+     "quarto": "Village - Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 1086739,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 929428,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 1300288,
+     "quarto": "Village - Preferred Location - King Bed",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 1080722,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 985866,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 1278110,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 1212468,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 1357149,
+     "quarto": "Village - Preferred Location - King Bed",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 919479,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 1017176,
+     "quarto": "Village - Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 1224022,
+     "quarto": "Village - Standard Location - King Bed",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 951241,
+     "quarto": "Village - Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 859078,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 859078,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 880937,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 829652,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 829652,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 829652,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 836809,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 839981,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 829652,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 1007081,
+     "quarto": "Tower - Resort View - King Bed",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 667207,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 833621,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 844739,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 848321,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 860260,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 860260,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 903980,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 907565,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 1055308,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 907565,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 951295,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 907565,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 1073334,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 1010515,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 993028,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 1010515,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 1010515,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 1006555,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 1055858,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 1027613,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 1055430,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 1136540,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-20": {
+     "pontos": 1205689,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-27": {
+     "pontos": 1140888,
+     "quarto": "Village - Standard Location",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-07-19",
+    "saida": "2027-07-26",
+    "pontos": 667207,
+    "quarto": "Village - Standard Location"
+   }
+  },
+  "JP059808": {
+   "nome": "Disney's Caribbean Beach Resort",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 1043290,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 1279953,
+     "quarto": "Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 1018329,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 1018329,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 1267323,
+     "quarto": "Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 1486573,
+     "quarto": "Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 1481951,
+     "quarto": "Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 1486573,
+     "quarto": "Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 1127868,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 1187810,
+     "quarto": "King Bed",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 1127613,
+     "quarto": "King Bed",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 1432946,
+     "quarto": "King Bed",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 1490271,
+     "quarto": "Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 1147288,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 1135267,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 1083968,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 1083968,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 1083968,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 1083968,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 1096912,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 1056235,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 1056235,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 1056235,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 1074723,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 912306,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 908329,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 908329,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 908329,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 917081,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 937375,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 932206,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 894027,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 894027,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 940948,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 1105683,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 1105683,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 1105683,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 1163465,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 1105683,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 1248611,
+     "quarto": "Preferred Location",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 1242979,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 1246677,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 1242979,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 1242979,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 1238352,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 1314613,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 1256372,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 1274861,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 1206106,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-20": {
+     "pontos": 1270511,
+     "quarto": "Standard Location",
+     "reembolsavel": true
+    },
+    "2027-12-27": {
+     "pontos": 1360328,
+     "quarto": "King Bed",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-08-16",
+    "saida": "2027-08-23",
+    "pontos": 894027,
+    "quarto": "Standard Location"
+   }
+  },
+  "JP335630": {
+   "nome": "Disney's Animal Kingdom Lodge",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 1546371,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 1495483,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 2065531,
+     "quarto": "Savanna View",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 1858043,
+     "quarto": "Water View",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 1712937,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 1785690,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 1651324,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 1569036,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 1694377,
+     "quarto": "Water View",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 1699951,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 1809409,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 1777719,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 1696294,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 1510578,
+     "quarto": "Water View",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 1559402,
+     "quarto": "Water View",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 1441788,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 1383745,
+     "quarto": "Water View",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 1377191,
+     "quarto": "Water View",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 1615556,
+     "quarto": "Resort View - King Bed",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 1436190,
+     "quarto": "Water View",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 1333073,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 1322144,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 1267456,
+     "quarto": "Water View",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 1272625,
+     "quarto": "Water View",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 1257920,
+     "quarto": "Water View",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 1251962,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 1255130,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 1256728,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 1419139,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 1919663,
+     "quarto": "Savanna View",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 1891439,
+     "quarto": "Savanna View",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 1532475,
+     "quarto": "Water View - King Bed",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 1400101,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 1398508,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 1484357,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 1646142,
+     "quarto": "Resort View - King Bed",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 1646142,
+     "quarto": "Resort View - King Bed",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 1761823,
+     "quarto": "Resort View - King Bed",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 1611161,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 1611161,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 1652106,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 1747118,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 1611161,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 1611161,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 1611161,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 1791257,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 1843727,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 1927609,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 2085038,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-12-20": {
+     "pontos": 2274657,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    },
+    "2027-12-27": {
+     "pontos": 2195951,
+     "quarto": "Resort View",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-07-05",
+    "saida": "2027-07-12",
+    "pontos": 1251962,
+    "quarto": "Resort View"
+   }
+  },
+  "JP140858": {
+   "nome": "Celebration Suites",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 211259,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 244367,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 300799,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 383804,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 377744,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 347434,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 277010,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 267220,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 316184,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 300328,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 257893,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 244369,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 256962,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 249964,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 302194,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 311523,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 289605,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 320379,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 346495,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 285875,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 237375,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 190270,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 189804,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 198201,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 206595,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 262558,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 255092,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 256491,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 262088,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 248567,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 234108,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 214521,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 211722,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 211722,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 223385,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 256960,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 261623,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 240171,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 254163,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 267685,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 284937,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 272817,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 270020,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 307791,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 283540,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 243434,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 283071,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 279346,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 253229,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 254162,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    },
+    "2027-12-20": {
+     "pontos": 408991,
+     "quarto": "One Bedroom Suite",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-06-07",
+    "saida": "2027-06-14",
+    "pontos": 189804,
+    "quarto": "One Bedroom Suite"
+   }
+  },
+  "JP833804": {
+   "nome": "Wyndham Garden Lake Buena Vista",
+   "por_data": {
+    "2027-01-04": {
+     "pontos": 283520,
+     "quarto": "STANDARD, 2 DOUBLE BEDS, COURTYARD VIEW",
+     "reembolsavel": true
+    },
+    "2027-01-11": {
+     "pontos": 297198,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-01-18": {
+     "pontos": 297198,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-01-25": {
+     "pontos": 297198,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-02-01": {
+     "pontos": 297198,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-02-08": {
+     "pontos": 353904,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-02-15": {
+     "pontos": 337155,
+     "quarto": "STANDARD, 2 DOUBLE BEDS",
+     "reembolsavel": true
+    },
+    "2027-02-22": {
+     "pontos": 343658,
+     "quarto": "STANDARD, 2 DOUBLE BEDS",
+     "reembolsavel": true
+    },
+    "2027-03-01": {
+     "pontos": 345317,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-03-08": {
+     "pontos": 326272,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-03-15": {
+     "pontos": 338809,
+     "quarto": "STANDARD, 2 DOUBLE BEDS",
+     "reembolsavel": true
+    },
+    "2027-03-22": {
+     "pontos": 354319,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-03-29": {
+     "pontos": 337082,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-04-05": {
+     "pontos": 273738,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-12": {
+     "pontos": 271206,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-04-19": {
+     "pontos": 273738,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-04-26": {
+     "pontos": 283884,
+     "quarto": "Standard 2 Doubles",
+     "reembolsavel": true
+    },
+    "2027-05-03": {
+     "pontos": 270804,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-05-10": {
+     "pontos": 247018,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-05-17": {
+     "pontos": 245477,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-05-24": {
+     "pontos": 253711,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-05-31": {
+     "pontos": 243928,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-06-07": {
+     "pontos": 256283,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-06-14": {
+     "pontos": 253193,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-06-21": {
+     "pontos": 250108,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-06-28": {
+     "pontos": 261351,
+     "quarto": "ROOM, 2 DOUBLE BEDS",
+     "reembolsavel": true
+    },
+    "2027-07-05": {
+     "pontos": 243928,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-07-12": {
+     "pontos": 243928,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-07-19": {
+     "pontos": 243928,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-07-26": {
+     "pontos": 243928,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-08-02": {
+     "pontos": 237239,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-08-09": {
+     "pontos": 237239,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-08-16": {
+     "pontos": 237239,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-08-23": {
+     "pontos": 237239,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-08-30": {
+     "pontos": 247338,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-09-06": {
+     "pontos": 237239,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-09-13": {
+     "pontos": 237239,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-09-20": {
+     "pontos": 237239,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-09-27": {
+     "pontos": 238528,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-10-04": {
+     "pontos": 254225,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-10-11": {
+     "pontos": 247276,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-10-18": {
+     "pontos": 273269,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-10-25": {
+     "pontos": 242646,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-11-01": {
+     "pontos": 271206,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-11-08": {
+     "pontos": 252680,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-11-15": {
+     "pontos": 248304,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-11-22": {
+     "pontos": 238528,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-11-29": {
+     "pontos": 242128,
+     "quarto": "2 Double Beds Room",
+     "reembolsavel": true
+    },
+    "2027-12-06": {
+     "pontos": 245865,
+     "quarto": "Standard Room Two Double Beds",
+     "reembolsavel": true
+    },
+    "2027-12-13": {
+     "pontos": 272568,
+     "quarto": "Two Double Beds - Non-Smoking",
+     "reembolsavel": true
+    },
+    "2027-12-20": {
+     "pontos": 349015,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    },
+    "2027-12-27": {
+     "pontos": 496245,
+     "quarto": "2 Double Beds Standard Room",
+     "reembolsavel": true
+    }
+   },
+   "menor": {
+    "entrada": "2027-08-02",
+    "saida": "2027-08-09",
+    "pontos": 237239,
+    "quarto": "2 Double Beds Room"
+   }
+  }
+ }
+}

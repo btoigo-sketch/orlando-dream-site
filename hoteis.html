@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hotéis em Orlando | Disney, Universal e econômicos — Orlando Dream Viagens</title>
+<meta name="description" content="Hotéis da Disney, da Universal e opções econômicas em Orlando, com a menor diária encontrada e os benefícios de cada um nos parques. Peça a cotação do seu período pelo WhatsApp." />
+<link rel="canonical" href="https://orlando-dream.netlify.app/hoteis.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Hotéis em Orlando" />
+<meta property="og:description" content="Hotéis da Disney, da Universal e opções econômicas em Orlando, com a menor diária encontrada e os benefícios de cada um nos parques. Peça a cotação do seu período pelo WhatsApp." />
+<meta property="og:url" content="https://orlando-dream.netlify.app/hoteis.html" />
+<meta property="og:image" content="https://orlando-dream.netlify.app/img/magic_kingdom.png" />
+<meta property="og:locale" content="pt_BR" />
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="hoteis.css" />
+</head>
+<body>
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <img class="logo-icon-img" src="img/logo-orlando-dream-claro.svg" alt="" />
+      <div><div class="logo-text">Orlando<strong>Dream</strong></div><div class="logo-sub">Ingressos e hotéis em Orlando</div></div>
+    </a>
+    <button class="mobile-menu-btn" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="hotel-nav" id="nav" aria-label="Principal">
+      <a href="index.html#ingressos">🎟️ Ingressos</a>
+      <a href="#hoteis" aria-current="page">🏨 Hotéis</a>
+      <a href="sobre-orlando.html">🌴 Sobre Orlando</a>
+      <a href="dicas-viagem.html">🧳 Dicas de Viagem</a>
+      <a href="index.html#contato">💬 Contato</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hotel-top"><div class="container">
+  <h1>Hotéis em Orlando, com a menor diária de cada um</h1>
+  <p>Escolha um hotel para ver a data daquela diária e os benefícios nos parques. Depois, peça a cotação do seu período.</p>
+</div></section>
+
+<main class="hotel-main" id="hoteis"><div class="container">
+  <div class="hotel-bar">
+    <div class="hotel-filtros" role="group" aria-label="Filtrar hotéis" id="filtros"></div>
+    <label class="hotel-ordem">Ordenar <select id="ordem"><option value="preco">Menor diária</option><option value="nome">Nome</option></select></label>
+  </div>
+  <ul class="hotel-grid" id="grade"></ul>
+  <div class="hotel-nota">
+    <p>Diárias de referência: média por noite em estadia de 7 noites, um quarto para 1 adulto. Para mais pessoas, o preço pode ser maior. Sujeitas a disponibilidade e mudança de preço. O valor final é confirmado na cotação. <span id="consulta"></span> Os benefícios são definidos pelos parques e podem mudar.</p>
+    <details><summary>Créditos das fotos</summary><p id="creditos"></p></details>
+  </div>
+</div></main>
+<footer style="background:#0a0c18;padding:24px;text-align:center;color:#A3ABBD;font-size:.8rem;">© 2026 Orlando Dream Viagens. Não somos afiliados à The Walt Disney Company, à NBCUniversal nem aos hotéis citados.</footer>
+
+<dialog class="hd" id="hd" aria-labelledby="hd-nome">
+  <button class="hd-x" id="hd-x" aria-label="Fechar">✕</button>
+  <div class="hd-grid">
+    <div class="hd-info">
+      <div id="hd-foto"></div>
+      <div class="hd-txt">
+        <h2 id="hd-nome"></h2><div class="hotel-local" id="hd-local"></div>
+        <div class="hd-diaria">Menor diária encontrada<strong id="hd-preco"></strong>média por noite, para esta estadia:</div>
+        <div class="hd-datas"><div><small>Entrada</small><b id="hd-ent"></b></div><em id="hd-n"></em><div><small>Saída</small><b id="hd-sai"></b></div></div>
+        <ul class="hd-lista"><li><b>Quarto:</b> <span id="hd-quarto"></span></li><li><b>Pessoas:</b> 1 adulto</li><li><b>Refeições:</b> não incluídas</li></ul>
+        <div class="hd-ben"><h3 id="hd-bt"></h3><ul id="hd-bl"></ul><p id="hd-bp">É preciso ter ingresso válido para o parque.</p></div>
+        <p class="hd-muda" style="margin-top:14px">Em outras datas, com outra duração ou com mais pessoas, o preço pode mudar. Taxas cobradas pelo hotel, se houver, são informadas na cotação.</p>
+      </div>
+    </div>
+    <form class="hd-form" id="form" novalidate>
+      <h3>Quanto fica no seu período?</h3>
+      <p>Informe as datas e a gente responde com o preço real.</p>
+      <div class="hd-2">
+        <div class="hd-campo"><label for="f-ent">Entrada</label><input type="date" id="f-ent" /></div>
+        <div class="hd-campo"><label for="f-sai">Saída</label><input type="date" id="f-sai" /></div>
+      </div>
+      <div class="hd-noites" id="f-noites" aria-live="polite"></div>
+      <button type="button" class="hd-usar" id="usar">Usar a data da menor diária</button>
+      <div class="hd-2">
+        <div class="hd-campo"><label for="f-ad">Adultos</label><select id="f-ad"></select></div>
+        <div class="hd-campo"><label for="f-cr">Crianças (até 17)</label><select id="f-cr"></select></div>
+      </div>
+      <div class="hd-idades" id="f-idades"></div>
+      <div class="hd-campo"><label for="f-nome">Seu nome</label><input id="f-nome" autocomplete="name" /></div>
+      <div class="hd-erro" id="f-erro" role="alert"></div>
+      <button class="btn hd-zap" type="submit">💬 Pedir cotação no WhatsApp</button>
+    </form>
+  </div>
+</dialog>
+
+<script src="hoteis-dados.js"></script>
+<script src="hoteis.js"></script>
+</body>
+</html>

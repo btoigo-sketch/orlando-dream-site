@@ -18,6 +18,7 @@
   <meta name="twitter:image" content="https://orlando-dream.netlify.app/img/magic_kingdom.png" />
   <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="hoteis.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -84,9 +85,10 @@
         <a href="#ingressos-individuais"           style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🏰 Disney</a>
         <a href="#ingressos-individuais-universal" style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎢 Universal</a>
         <a href="#outros-parques"                  style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎡 + Parques</a>
+        <a href="#hoteis"                          style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🏨 Hotéis</a>
         <a href="sobre-orlando.html"               style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🌴 Sobre Orlando</a>
-        <a href="dicas-viagem.html"                style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🧳 Dicas de Viagem</a>
-        <a href="#aluguel-carro"                   style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🚗 Aluguel de carro</a>
+        <a href="dicas-viagem.html"                style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🧳 Dicas</a>
+        <a href="#aluguel-carro"                   style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🚗 Carro</a>
         <a href="#contato"                         style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">💬 Contato</a>
       </nav>
     </div>
@@ -260,9 +262,9 @@
   </section>
 
   <!-- ===== INGRESSOS INDIVIDUAIS DISNEY ===== -->
-  <section id="ingressos-individuais" class="section section-light">
+  <section id="ingressos-individuais" class="section section-navy">
     <div class="container">
-      <div class="section-header center">
+      <div class="section-header center light">
         <div class="section-tag section-tag-cyan">🏰 Parques individuais</div>
         <h2>Ingressos Disney — 1 Dia</h2>
         <p>Prefere escolher apenas um parque? Veja os preços estimados por data de cada parque Disney e solicite sua cotação personalizada.</p>
@@ -360,9 +362,9 @@
   </section>
 
   <!-- ===== INGRESSOS INDIVIDUAIS UNIVERSAL ===== -->
-  <section id="ingressos-individuais-universal" class="section section-navy">
+  <section id="ingressos-individuais-universal" class="section section-white">
     <div class="container">
-      <div class="section-header center light">
+      <div class="section-header center">
         <div class="section-tag section-tag-purple">🎢 Parques individuais</div>
         <h2>Ingressos Universal — 1 Dia</h2>
         <p>Prefere um parque específico da Universal? Veja os preços estimados por data e solicite sua cotação personalizada.</p>
@@ -460,9 +462,9 @@
   </section>
 
   <!-- ===== OUTROS PARQUES ===== -->
-  <section id="outros-parques" class="section section-white">
+  <section id="outros-parques" class="section section-navy">
     <div class="container">
-      <div class="section-header center">
+      <div class="section-header center light">
         <div class="section-tag section-tag-cyan">🎡 Outros parques</div>
         <h2>SeaWorld, Busch Gardens, Kennedy e Legoland</h2>
         <p>Complete o roteiro além da Disney e da Universal. Veja os preços estimados por data e solicite sua cotação personalizada.</p>
@@ -582,6 +584,36 @@
 
       </div>
       <p class="price-note">* Preços estimados de referência. Os valores reais são confirmados pela agência no momento da cotação, podendo variar conforme disponibilidade e data.</p>
+    </div>
+  </section>
+
+  <!-- ===== HOTÉIS (chamada com carrossel) ===== -->
+  <section id="hoteis" class="hv">
+    <div class="container">
+      <div class="hv-top">
+        <div><h2>Hotéis em Orlando<span id="hv-min"></span></h2>
+        <p>Hotéis da Disney, da Universal e opções econômicas. Muitos dão tempo extra nos parques.</p></div>
+        <a class="hv-todos" id="hv-todos" href="hoteis.html">Ver todos os hotéis</a>
+      </div>
+      <div class="hv-car" id="hv" role="region" aria-roledescription="carrossel" aria-label="Hotéis em Orlando, do mais barato ao mais caro">
+        <div class="hv-palco">
+          <div class="hv-fotos" id="hv-fotos"></div>
+          <div class="hv-ctrl">
+            <button id="hv-ant" aria-label="Hotel anterior">‹</button>
+            <button id="hv-pausa" aria-label="Pausar">❚❚</button>
+            <button id="hv-prox" aria-label="Próximo hotel">›</button>
+            <span class="hv-num" id="hv-num"></span>
+          </div>
+          <small class="hv-cred" id="hv-cred"></small>
+        </div>
+        <div class="hv-painel" id="hv-painel"></div>
+      </div>
+      <div class="hv-faixa" id="hv-faixa">
+        <button class="hv-seta" id="hv-volta" aria-label="Ver hotéis anteriores da lista">‹</button>
+        <div class="hv-tira" id="hv-tira" role="group" aria-label="Escolher hotel"></div>
+        <button class="hv-seta" id="hv-mais" aria-label="Ver mais hotéis da lista">›</button>
+      </div>
+      <p class="hv-nota">Média por noite em estadia de 7 noites, para 1 adulto, na data mais barata encontrada. Para mais pessoas, o preço pode ser maior. Sujeito a disponibilidade.</p>
     </div>
   </section>
 
@@ -895,6 +927,8 @@
   </script>
 
   <script src="precos.js"></script>
+  <script src="hoteis-dados.js"></script>
+  <script src="hoteis-carrossel.js"></script>
   <script>
     // Atualiza preços nos cards
     async function updateDestaques() {
