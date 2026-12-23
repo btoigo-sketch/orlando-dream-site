@@ -17,22 +17,45 @@
 <link rel="stylesheet" href="hoteis.css" />
 </head>
 <body>
-<header class="header">
-  <div class="container header-inner">
-    <a href="index.html" class="logo">
-      <img class="logo-icon-img" src="img/logo-orlando-dream-claro.svg" alt="" />
-      <div><div class="logo-text">Orlando<strong>Dream</strong></div><div class="logo-sub">Ingressos e hotéis em Orlando</div></div>
-    </a>
-    <button class="mobile-menu-btn" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="hotel-nav" id="nav" aria-label="Principal">
-      <a href="index.html#ingressos">🎟️ Ingressos</a>
-      <a href="#hoteis" aria-current="page">🏨 Hotéis</a>
-      <a href="sobre-orlando.html">🌴 Sobre Orlando</a>
-      <a href="dicas-viagem.html">🧳 Dicas de Viagem</a>
-      <a href="index.html#contato">💬 Contato</a>
-    </nav>
+<!-- ===== UTILITY BAR ===== -->
+  <div class="util-bar">
+    <div class="container util-bar-inner">
+      <div class="util-left">
+        <a href="https://wa.me/5551980585594" target="_blank" class="util-whatsapp">📱 WhatsApp: (51) 98058-5594</a>
+        <span>✉️ b.toigo@gmail.com</span>
+      </div>
+      <div class="util-right">
+        <a href="index.html#cotacao" class="util-cta-link">Solicitar cotação</a>
+      </div>
+    </div>
   </div>
-</header>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img class="logo-icon-img" src="img/logo-orlando-dream-claro.svg" alt="Orlando Dream" />
+        <div>
+          <div class="logo-text">Orlando<strong style="-webkit-text-stroke:.7px #0a2fa0">Dream</strong></div>
+          <div class="logo-sub">Ingressos Disney &amp; Universal</div>
+        </div>
+      </a>
+
+      <button class="mobile-menu-btn" onclick="document.querySelector('.header-nav').classList.toggle('mobile-open')" aria-label="Abrir menu">☰</button>
+
+      <nav class="header-nav" style="display:flex;gap:12px;flex:1;justify-content:center;flex-wrap:nowrap;">
+        <a href="index.html#ingressos"                       style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎟️ Combos</a>
+        <a href="index.html#ingressos-individuais"           style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🏰 Disney</a>
+        <a href="index.html#ingressos-individuais-universal" style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎢 Universal</a>
+        <a href="index.html#outros-parques"                  style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎡 + Parques</a>
+        <a href="hoteis.html" aria-current="page"                          style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🏨 Hotéis</a>
+        <a href="sobre-orlando.html"               style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🌴 Sobre Orlando</a>
+        <a href="dicas-viagem.html"                style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🧳 Dicas</a>
+        <a href="index.html#aluguel-carro"                   style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🚗 Carro</a>
+        <a href="index.html#contato"                         style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">💬 Contato</a>
+      </nav>
+    </div>
+  </header>
 
 <section class="hotel-top"><div class="container">
   <h1>Hotéis em Orlando, com a menor diária de cada um</h1>

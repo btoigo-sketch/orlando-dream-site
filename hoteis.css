@@ -1,7 +1,4 @@
 /* ===== PÁGINA DE HOTÉIS ===== */
-.hotel-nav{display:flex;gap:20px;flex:1;justify-content:center}
-.hotel-nav a{font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;padding:6px 0;border-bottom:3px solid transparent}
-.hotel-nav a[aria-current]{border-color:var(--cyan)}
 .hotel-top{background:var(--navy);color:#fff;padding:36px 0 32px}
 .hotel-top h1{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:900;line-height:1.15;margin-bottom:10px;text-wrap:balance}
 .hotel-top p{color:rgba(255,255,255,.82);max-width:640px}
@@ -77,24 +74,11 @@
 .hd-erro{color:#B3122A;font-weight:800;font-size:.88rem;min-height:1.4em;margin-bottom:6px}
 .hd-zap{background:#0A7A55;color:#fff;justify-content:center;min-height:50px;width:100%}
 .hd-zap:hover{background:#086444}
-@media (max-width:940px){
-  .hotel-nav{display:none}.hotel-nav.aberto{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;box-shadow:var(--shadow-lg);padding:8px 20px}
-  .hotel-nav.aberto a{padding:12px 0;font-size:1rem}
-  .header-inner{position:relative}
 }
 @media (max-width:760px){
   .hd{width:100vw;max-width:100vw;max-height:94dvh;margin:auto 0 0;border-radius:18px 18px 0 0}
   .hd-grid{grid-template-columns:1fr}.hd-info .hotel-foto{aspect-ratio:21/9}
   .hd-txt,.hd-form{padding:18px 20px 22px}.hd-form h3{margin-right:0}
-}
-@media (min-width:641px) and (max-width:940px){
-  /* tablets: menu recolhido no botão ☰ (na home e na página de hotéis) */
-  .mobile-menu-btn{display:flex!important;margin-right:20px}
-  .header-inner{position:relative}
-  .header-nav,.hotel-nav{left:-20px!important}
-  .header-nav{display:none!important;position:absolute;top:100%;left:0;right:0;z-index:300;flex-direction:column;gap:2px!important;background:#fff;box-shadow:var(--shadow-lg);padding:8px 20px 14px}
-  .header-nav.mobile-open{display:flex!important}
-  .header-nav a{font-size:1rem!important;padding:10px 6px}
 }
 @media (prefers-reduced-motion:reduce){.hotel-card{transition:none}.hotel-card:hover{transform:none}}
 

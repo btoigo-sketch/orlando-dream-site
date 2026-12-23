@@ -20,12 +20,13 @@
   <link rel="stylesheet" href="style.css" />
   <style>
     :root {
-      --accent-gold: #f8d57e;
-      --bg-dark:     #0d0f1a;
-      --bg-card:     #161829;
-      --bg-card2:    #1a1d30;
-      --text-main:   #e8eaf0;
-      --text-sub:    #9098b8;
+      --accent-gold: #F5A623;
+      --destaque:    #00708A;
+      --bg-dark:     #F4F7FB;
+      --bg-card:     #FFFFFF;
+      --bg-card2:    #FFFFFF;
+      --text-main:   #0D1F3C;
+      --text-sub:    #46536A;
     }
     body { background: var(--bg-dark); color: var(--text-main); font-family: 'Nunito', sans-serif; margin: 0; }
 
@@ -37,52 +38,44 @@
     }
     .dicas-hero-content { position: relative; z-index: 1; padding: 60px 20px; }
     .dicas-hero h1 { font-size: 2.6rem; font-weight: 900; color: #fff; margin: 0 0 12px; }
-    .dicas-hero h1 span { color: var(--accent-gold); }
+    .dicas-hero h1 span { color: #FFD166; }
     .dicas-hero p { font-size: 1.1rem; color: #dde; max-width: 620px; margin: 0 auto; }
 
-    /* ── HEADER OVERRIDE ── */
-    .header { background: #10121f !important; border-bottom: 1px solid #1e2240; }
-    .header .logo-text { color: #fff; }
-    .header .logo-text strong { color: var(--accent-gold); }
-    .header .logo-sub { color: #90a0c0; }
-    .header .mobile-menu-btn { color: #fff; border-color: rgba(255,255,255,.25); }
     @media (max-width: 640px) {
-      .header .header-nav { border-top-color: rgba(255,255,255,.1); }
-      .header .header-nav a:hover { background: rgba(255,255,255,.06); }
-    }
+        }
 
     /* ── CONTEÚDO ── */
     .dicas-content { max-width: 1100px; margin: 0 auto; padding: 50px 24px 80px; }
     .section-title {
-      font-size: 1.3rem; font-weight: 900; color: var(--accent-gold);
+      font-size: 1.3rem; font-weight: 900; color: var(--destaque);
       margin: 0 0 20px; display: flex; align-items: center; gap: 10px;
     }
-    .section-title::after { content: ''; flex: 1; height: 1px; background: linear-gradient(to right, #f8d57e44, transparent); }
+    .section-title::after { content: ''; flex: 1; height: 1px; background: linear-gradient(to right, #C5D3E3, transparent); }
 
     .dicas-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
     .dica-card {
       background: var(--bg-card); border-radius: 14px; overflow: hidden;
-      border: 1px solid #1e2240; text-decoration: none; color: inherit;
+      border: 1px solid #DDE4EE; text-decoration: none; color: inherit;
       display: flex; flex-direction: column;
       transition: transform .2s, box-shadow .2s;
     }
-    .dica-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,.5); }
-    .dica-card-img { width: 100%; height: 170px; object-fit: cover; display: block; background: linear-gradient(135deg, #1a1d30, #22264a); }
+    .dica-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(13,31,60,.16); }
+    .dica-card-img { width: 100%; height: 170px; object-fit: cover; display: block; background: linear-gradient(135deg, #E3EAF3, #F1F5FA); }
     .dica-card-body { padding: 18px 20px; flex: 1; display: flex; flex-direction: column; }
     .dica-card-tag {
       font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .6px;
-      color: var(--accent-gold); margin-bottom: 8px;
+      color: var(--destaque); margin-bottom: 8px;
     }
-    .dica-card-title { font-size: 1.08rem; font-weight: 800; color: #fff; margin: 0 0 8px; line-height: 1.3; }
+    .dica-card-title { font-size: 1.08rem; font-weight: 800; color: var(--text-main); margin: 0 0 8px; line-height: 1.3; }
     .dica-card-desc { font-size: .85rem; color: var(--text-sub); line-height: 1.5; margin: 0; flex: 1; }
-    .dica-card-cta { margin-top: 14px; font-size: .82rem; font-weight: 800; color: var(--accent-gold); }
+    .dica-card-cta { margin-top: 14px; font-size: .82rem; font-weight: 800; color: var(--destaque); }
 
     .dica-card-soon {
-      background: var(--bg-card2); border-radius: 14px; border: 1px dashed #2a2e50;
+      background: var(--bg-card2); border-radius: 14px; border: 1px dashed #DDE4EE;
       padding: 24px 20px; display: flex; flex-direction: column; justify-content: center;
       align-items: center; text-align: center; color: var(--text-sub); font-size: .85rem;
     }
-    .dica-card-soon strong { color: #ccd; display: block; margin-bottom: 6px; font-size: .95rem; }
+    .dica-card-soon strong { color: #2B3A55; display: block; margin-bottom: 6px; font-size: .95rem; }
 
     @media(max-width:600px) {
       .dicas-hero h1 { font-size: 1.9rem; }
@@ -106,43 +99,49 @@
 <body>
 
 <!-- ===== UTILITY BAR ===== -->
-<div class="util-bar">
-  <div class="container util-bar-inner">
-    <div class="util-left">
-      <a href="https://wa.me/5551980585594" target="_blank" class="util-whatsapp">📱 WhatsApp: (51) 98058-5594</a>
-      <span>✉️ b.toigo@gmail.com</span>
-    </div>
-    <div class="util-right">
-      <a href="index.html#cotacao" class="util-cta-link">Solicitar cotação</a>
-    </div>
-  </div>
-</div>
-
-<!-- ===== HEADER ===== -->
-<header class="header">
-  <div class="container header-inner">
-    <a href="index.html" class="logo">
-      <img class="logo-icon-img" src="img/logo-orlando-dream-escuro.svg" alt="Orlando Dream" />
-      <div>
-        <div class="logo-text">Orlando<strong>Dream</strong></div>
-        <div class="logo-sub">Ingressos Disney &amp; Universal</div>
+  <div class="util-bar">
+    <div class="container util-bar-inner">
+      <div class="util-left">
+        <a href="https://wa.me/5551980585594" target="_blank" class="util-whatsapp">📱 WhatsApp: (51) 98058-5594</a>
+        <span>✉️ b.toigo@gmail.com</span>
       </div>
-    </a>
-    <button class="mobile-menu-btn" onclick="document.querySelector('.header-nav').classList.toggle('mobile-open')" aria-label="Abrir menu">☰</button>
-    <nav class="header-nav" style="display:flex;gap:16px;flex:1;justify-content:center;flex-wrap:nowrap;">
-      <a href="index.html#ingressos"  style="font-weight:800;font-size:.88rem;color:#90a0c0;white-space:nowrap;">🎟️ Ingressos</a>
-      <a href="index.html#parques"    style="font-weight:800;font-size:.88rem;color:#90a0c0;white-space:nowrap;">🏰 Os Parques</a>
-      <a href="sobre-orlando.html"    style="font-weight:800;font-size:.88rem;color:#90a0c0;white-space:nowrap;">🌴 Sobre Orlando</a>
-      <a href="dicas-viagem.html"     style="font-weight:800;font-size:.88rem;color:var(--accent-gold);white-space:nowrap;">🧳 Dicas de Viagem</a>
-      <a href="index.html#contato"    style="font-weight:800;font-size:.88rem;color:#90a0c0;white-space:nowrap;">💬 Contato</a>
-    </nav>
+      <div class="util-right">
+        <a href="index.html#cotacao" class="util-cta-link">Solicitar cotação</a>
+      </div>
+    </div>
   </div>
-</header>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img class="logo-icon-img" src="img/logo-orlando-dream-claro.svg" alt="Orlando Dream" />
+        <div>
+          <div class="logo-text">Orlando<strong style="-webkit-text-stroke:.7px #0a2fa0">Dream</strong></div>
+          <div class="logo-sub">Ingressos Disney &amp; Universal</div>
+        </div>
+      </a>
+
+      <button class="mobile-menu-btn" onclick="document.querySelector('.header-nav').classList.toggle('mobile-open')" aria-label="Abrir menu">☰</button>
+
+      <nav class="header-nav" style="display:flex;gap:12px;flex:1;justify-content:center;flex-wrap:nowrap;">
+        <a href="index.html#ingressos"                       style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎟️ Combos</a>
+        <a href="index.html#ingressos-individuais"           style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🏰 Disney</a>
+        <a href="index.html#ingressos-individuais-universal" style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎢 Universal</a>
+        <a href="index.html#outros-parques"                  style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎡 + Parques</a>
+        <a href="hoteis.html"                          style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🏨 Hotéis</a>
+        <a href="sobre-orlando.html"               style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🌴 Sobre Orlando</a>
+        <a href="dicas-viagem.html" aria-current="page"                style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🧳 Dicas</a>
+        <a href="index.html#aluguel-carro"                   style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🚗 Carro</a>
+        <a href="index.html#contato"                         style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">💬 Contato</a>
+      </nav>
+    </div>
+  </header>
 
 <!-- ===== HERO ===== -->
 <section class="dicas-hero">
   <div class="dicas-hero-content">
-    <div style="font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent-gold);text-transform:uppercase;margin-bottom:12px;">🧳 Guia Prático</div>
+    <div style="font-size:.8rem;font-weight:800;letter-spacing:2px;color:#FFD166;text-transform:uppercase;margin-bottom:12px;">🧳 Guia Prático</div>
     <h1>Dicas para sua Viagem a <span>Disney &amp; Universal Orlando</span></h1>
     <p>Tudo o que você precisa saber para planejar sua viagem aos parques Disney e Universal em Orlando com tranquilidade: transporte, pedágios, internet, documentação e muito mais.</p>
   </div>
@@ -199,14 +198,14 @@
 <!-- ===== CTA FINAL ===== -->
 <section style="background:linear-gradient(135deg,#0d2050,#1a0d3e);padding:60px 24px;text-align:center;">
   <div style="max-width:600px;margin:0 auto;">
-    <div style="font-size:.8rem;font-weight:800;letter-spacing:2px;color:#f8d57e;text-transform:uppercase;margin-bottom:12px;">🎟️ Pronto para ir a Orlando?</div>
+    <div style="font-size:.8rem;font-weight:800;letter-spacing:2px;color:#F5A623;text-transform:uppercase;margin-bottom:12px;">🎟️ Pronto para ir a Orlando?</div>
     <h2 style="font-size:2rem;font-weight:900;color:#fff;margin:0 0 12px;">Solicite sua cotação personalizada</h2>
-    <p style="color:#aab;font-size:1rem;margin:0 0 28px;">Com ingressos em pontos Azul, você economiza muito. Montamos o pacote ideal para você e sua família.</p>
-    <a href="index.html#cotacao" style="display:inline-block;background:#f8d57e;color:#1a1a2e;font-weight:900;font-size:1rem;padding:14px 36px;border-radius:30px;text-decoration:none;">📋 Solicitar cotação grátis →</a>
+    <p style="color:rgba(255,255,255,.82);font-size:1rem;margin:0 0 28px;">Com ingressos em pontos Azul, você economiza muito. Montamos o pacote ideal para você e sua família.</p>
+    <a href="index.html#cotacao" style="display:inline-block;background:#F5A623;color:#1a1a2e;font-weight:900;font-size:1rem;padding:14px 36px;border-radius:30px;text-decoration:none;">📋 Solicitar cotação grátis →</a>
   </div>
 </section>
 
-<footer style="background:#0a0c18;padding:24px;text-align:center;color:#555;font-size:.8rem;border-top:1px solid #1e2240;">
+<footer style="background:#0a0c18;padding:24px;text-align:center;color:#A3ABBD;font-size:.8rem;">
   © 2026 Orlando Dream Viagens — Ingressos Disney &amp; Universal
 </footer>
 

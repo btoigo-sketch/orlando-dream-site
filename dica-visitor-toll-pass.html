@@ -20,28 +20,22 @@
   <link rel="stylesheet" href="style.css" />
   <style>
     :root {
-      --accent-gold: #f8d57e;
-      --bg-dark:     #0d0f1a;
-      --bg-card:     #161829;
-      --bg-card2:    #1a1d30;
-      --text-main:   #e8eaf0;
-      --text-sub:    #9098b8;
+      --accent-gold: #F5A623;
+      --destaque:    #00708A;
+      --bg-dark:     #FFFFFF;
+      --bg-card:     #FFFFFF;
+      --bg-card2:    #F4F7FB;
+      --text-main:   #0D1F3C;
+      --text-sub:    #46536A;
     }
     body { background: var(--bg-dark); color: var(--text-main); font-family: 'Nunito', sans-serif; margin: 0; }
-    .header { background: #10121f !important; border-bottom: 1px solid #1e2240; }
-    .header .logo-text { color: #fff; }
-    .header .logo-text strong { color: var(--accent-gold); }
-    .header .logo-sub { color: #90a0c0; }
-    .header .mobile-menu-btn { color: #fff; border-color: rgba(255,255,255,.25); }
     @media (max-width: 640px) {
-      .header .header-nav { border-top-color: rgba(255,255,255,.1); }
-      .header .header-nav a:hover { background: rgba(255,255,255,.06); }
-    }
+        }
 
     /* ── BREADCRUMB ── */
     .breadcrumb { max-width: 780px; margin: 24px auto 0; padding: 0 24px; font-size: .82rem; color: var(--text-sub); }
     .breadcrumb a { color: var(--text-sub); text-decoration: none; }
-    .breadcrumb a:hover { color: var(--accent-gold); }
+    .breadcrumb a:hover { color: var(--destaque); }
 
     /* ── ARTIGO ── */
     .article { max-width: 780px; margin: 0 auto; padding: 20px 24px 80px; }
@@ -49,10 +43,10 @@
       display: inline-block; font-size: .75rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;
       color: #1a1a2e; background: var(--accent-gold); padding: 5px 14px; border-radius: 20px; margin-bottom: 16px;
     }
-    .article h1 { font-size: 2.1rem; font-weight: 900; color: #fff; line-height: 1.25; margin: 0 0 14px; }
+    .article h1 { font-size: 2.1rem; font-weight: 900; color: var(--text-main); line-height: 1.25; margin: 0 0 14px; }
     .article-lead { font-size: 1.05rem; color: var(--text-sub); line-height: 1.6; margin-bottom: 28px; }
 
-    .article-img-wrap { border-radius: 14px; overflow: hidden; margin: 24px 0 8px; border: 1px solid #1e2240; }
+    .article-img-wrap { border-radius: 14px; overflow: hidden; margin: 24px 0 8px; border: 1px solid #DDE4EE; }
     .article-img-wrap img { width: 100%; display: block; }
     .article-img-caption { font-size: .78rem; color: var(--text-sub); text-align: center; margin: 0 0 28px; font-style: italic; }
 
@@ -61,46 +55,46 @@
     .article-img-pair img { height: 100%; object-fit: cover; }
 
     .article h2 {
-      font-size: 1.35rem; font-weight: 900; color: var(--accent-gold);
-      margin: 40px 0 16px; padding-top: 8px; border-top: 1px solid #1e2240;
+      font-size: 1.35rem; font-weight: 900; color: var(--destaque);
+      margin: 40px 0 16px; padding-top: 8px; border-top: 1px solid #DDE4EE;
     }
-    .article p { font-size: .98rem; line-height: 1.75; color: #d5d8e8; margin: 0 0 16px; }
+    .article p { font-size: .98rem; line-height: 1.75; color: #2B3A55; margin: 0 0 16px; }
     .article ul { margin: 0 0 20px; padding-left: 22px; }
-    .article li { font-size: .95rem; line-height: 1.7; color: #d5d8e8; margin-bottom: 6px; }
+    .article li { font-size: .95rem; line-height: 1.7; color: #2B3A55; margin-bottom: 6px; }
 
     .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0 8px; }
-    .pros-cons-box { background: var(--bg-card2); border-radius: 12px; padding: 18px 20px; border: 1px solid #1e2240; }
+    .pros-cons-box { background: var(--bg-card2); border-radius: 12px; padding: 18px 20px; border: 1px solid #DDE4EE; }
     .pros-cons-box h3 { font-size: .95rem; margin: 0 0 10px; }
-    .pros-cons-box.pros h3 { color: #81c784; }
-    .pros-cons-box.cons h3 { color: #ef9a9a; }
+    .pros-cons-box.pros h3 { color: #0A6B4A; }
+    .pros-cons-box.cons h3 { color: #A81C30; }
     .pros-cons-box ul { margin: 0; padding-left: 18px; }
-    .pros-cons-box li { font-size: .85rem; color: #ccd; margin-bottom: 6px; line-height: 1.5; }
+    .pros-cons-box li { font-size: .85rem; color: #2B3A55; margin-bottom: 6px; line-height: 1.5; }
 
     .info-box-list { list-style: none; padding: 0; margin: 0 0 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .info-box-list li {
       background: var(--bg-card2); border-radius: 10px; padding: 10px 14px; font-size: .85rem;
-      color: #ccd; border-left: 3px solid var(--accent-gold);
+      color: #2B3A55; border-left: 3px solid var(--accent-gold);
     }
 
     .update-box {
       margin: 24px 0 32px; padding: 20px 22px; border-radius: 14px;
-      background: linear-gradient(135deg, rgba(248,213,126,.14), rgba(248,213,126,.04));
-      border: 1px solid rgba(248,213,126,.4);
+      background: linear-gradient(135deg, rgba(245,166,35,.14), rgba(245,166,35,.04));
+      border: 1px solid rgba(245,166,35,.4);
     }
     .update-box-tag {
       display: inline-flex; align-items: center; gap: 6px; font-size: .72rem; font-weight: 900;
       text-transform: uppercase; letter-spacing: .6px; color: #1a1a2e; background: var(--accent-gold);
       padding: 4px 12px; border-radius: 20px; margin-bottom: 10px;
     }
-    .update-box p { margin: 0; font-size: .95rem; color: #f0eee0; line-height: 1.65; }
+    .update-box p { margin: 0; font-size: .95rem; color: #2B3A55; line-height: 1.65; }
     .update-box p + p { margin-top: 10px; }
-    .update-box strong { color: var(--accent-gold); }
+    .update-box strong { color: var(--destaque); }
 
     .source-note {
       margin-top: 40px; padding: 16px 20px; background: var(--bg-card2); border-radius: 12px;
-      font-size: .8rem; color: var(--text-sub); border: 1px solid #1e2240;
+      font-size: .8rem; color: var(--text-sub); border: 1px solid #DDE4EE;
     }
-    .source-note a { color: var(--accent-gold); }
+    .source-note a { color: var(--destaque); }
 
     @media(max-width:640px) {
       .article h1 { font-size: 1.6rem; }
@@ -129,38 +123,44 @@
 <body>
 
 <!-- ===== UTILITY BAR ===== -->
-<div class="util-bar">
-  <div class="container util-bar-inner">
-    <div class="util-left">
-      <a href="https://wa.me/5551980585594" target="_blank" class="util-whatsapp">📱 WhatsApp: (51) 98058-5594</a>
-      <span>✉️ b.toigo@gmail.com</span>
-    </div>
-    <div class="util-right">
-      <a href="index.html#cotacao" class="util-cta-link">Solicitar cotação</a>
-    </div>
-  </div>
-</div>
-
-<!-- ===== HEADER ===== -->
-<header class="header">
-  <div class="container header-inner">
-    <a href="index.html" class="logo">
-      <img class="logo-icon-img" src="img/logo-orlando-dream-escuro.svg" alt="Orlando Dream" />
-      <div>
-        <div class="logo-text">Orlando<strong>Dream</strong></div>
-        <div class="logo-sub">Ingressos Disney &amp; Universal</div>
+  <div class="util-bar">
+    <div class="container util-bar-inner">
+      <div class="util-left">
+        <a href="https://wa.me/5551980585594" target="_blank" class="util-whatsapp">📱 WhatsApp: (51) 98058-5594</a>
+        <span>✉️ b.toigo@gmail.com</span>
       </div>
-    </a>
-    <button class="mobile-menu-btn" onclick="document.querySelector('.header-nav').classList.toggle('mobile-open')" aria-label="Abrir menu">☰</button>
-    <nav class="header-nav" style="display:flex;gap:16px;flex:1;justify-content:center;flex-wrap:nowrap;">
-      <a href="index.html#ingressos"  style="font-weight:800;font-size:.88rem;color:#90a0c0;white-space:nowrap;">🎟️ Ingressos</a>
-      <a href="index.html#parques"    style="font-weight:800;font-size:.88rem;color:#90a0c0;white-space:nowrap;">🏰 Os Parques</a>
-      <a href="sobre-orlando.html"    style="font-weight:800;font-size:.88rem;color:#90a0c0;white-space:nowrap;">🌴 Sobre Orlando</a>
-      <a href="dicas-viagem.html"     style="font-weight:800;font-size:.88rem;color:var(--accent-gold);white-space:nowrap;">🧳 Dicas de Viagem</a>
-      <a href="index.html#contato"    style="font-weight:800;font-size:.88rem;color:#90a0c0;white-space:nowrap;">💬 Contato</a>
-    </nav>
+      <div class="util-right">
+        <a href="index.html#cotacao" class="util-cta-link">Solicitar cotação</a>
+      </div>
+    </div>
   </div>
-</header>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img class="logo-icon-img" src="img/logo-orlando-dream-claro.svg" alt="Orlando Dream" />
+        <div>
+          <div class="logo-text">Orlando<strong style="-webkit-text-stroke:.7px #0a2fa0">Dream</strong></div>
+          <div class="logo-sub">Ingressos Disney &amp; Universal</div>
+        </div>
+      </a>
+
+      <button class="mobile-menu-btn" onclick="document.querySelector('.header-nav').classList.toggle('mobile-open')" aria-label="Abrir menu">☰</button>
+
+      <nav class="header-nav" style="display:flex;gap:12px;flex:1;justify-content:center;flex-wrap:nowrap;">
+        <a href="index.html#ingressos"                       style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎟️ Combos</a>
+        <a href="index.html#ingressos-individuais"           style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🏰 Disney</a>
+        <a href="index.html#ingressos-individuais-universal" style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎢 Universal</a>
+        <a href="index.html#outros-parques"                  style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🎡 + Parques</a>
+        <a href="hoteis.html"                          style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🏨 Hotéis</a>
+        <a href="sobre-orlando.html"               style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🌴 Sobre Orlando</a>
+        <a href="dicas-viagem.html" aria-current="true"                style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🧳 Dicas</a>
+        <a href="index.html#aluguel-carro"                   style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">🚗 Carro</a>
+        <a href="index.html#contato"                         style="font-weight:800;font-size:.88rem;color:var(--navy);white-space:nowrap;">💬 Contato</a>
+      </nav>
+    </div>
+  </header>
 
 <div class="breadcrumb">
   <a href="index.html">Início</a> › <a href="dicas-viagem.html">Dicas para sua Viagem</a> › Visitor Toll Pass
@@ -291,21 +291,21 @@
   </div>
 
   <div style="margin-top:36px;">
-    <a href="dicas-viagem.html" style="color:var(--accent-gold);font-weight:800;text-decoration:none;font-size:.9rem;">← Voltar para Dicas para sua Viagem</a>
+    <a href="dicas-viagem.html" style="color:var(--destaque);font-weight:800;text-decoration:none;font-size:.9rem;">← Voltar para Dicas para sua Viagem</a>
   </div>
 </article>
 
 <!-- ===== CTA FINAL ===== -->
 <section style="background:linear-gradient(135deg,#0d2050,#1a0d3e);padding:60px 24px;text-align:center;">
   <div style="max-width:600px;margin:0 auto;">
-    <div style="font-size:.8rem;font-weight:800;letter-spacing:2px;color:#f8d57e;text-transform:uppercase;margin-bottom:12px;">🎟️ Pronto para ir a Orlando?</div>
+    <div style="font-size:.8rem;font-weight:800;letter-spacing:2px;color:#F5A623;text-transform:uppercase;margin-bottom:12px;">🎟️ Pronto para ir a Orlando?</div>
     <h2 style="font-size:2rem;font-weight:900;color:#fff;margin:0 0 12px;">Solicite sua cotação personalizada</h2>
-    <p style="color:#aab;font-size:1rem;margin:0 0 28px;">Com ingressos em pontos Azul, você economiza muito. Montamos o pacote ideal para você e sua família.</p>
-    <a href="index.html#cotacao" style="display:inline-block;background:#f8d57e;color:#1a1a2e;font-weight:900;font-size:1rem;padding:14px 36px;border-radius:30px;text-decoration:none;">📋 Solicitar cotação grátis →</a>
+    <p style="color:rgba(255,255,255,.82);font-size:1rem;margin:0 0 28px;">Com ingressos em pontos Azul, você economiza muito. Montamos o pacote ideal para você e sua família.</p>
+    <a href="index.html#cotacao" style="display:inline-block;background:#F5A623;color:#1a1a2e;font-weight:900;font-size:1rem;padding:14px 36px;border-radius:30px;text-decoration:none;">📋 Solicitar cotação grátis →</a>
   </div>
 </section>
 
-<footer style="background:#0a0c18;padding:24px;text-align:center;color:#555;font-size:.8rem;border-top:1px solid #1e2240;">
+<footer style="background:#0a0c18;padding:24px;text-align:center;color:#A3ABBD;font-size:.8rem;">
   © 2026 Orlando Dream Viagens — Ingressos Disney &amp; Universal
 </footer>
 

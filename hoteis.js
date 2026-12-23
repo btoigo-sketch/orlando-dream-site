@@ -56,7 +56,6 @@ $('filtros').onclick = e => { const b = e.target.closest('button'); if (!b) retu
 $('ordem').onchange = desenhar;
 $('hd-x').onclick = () => $('hd').close();
 $('hd').onclick = e => { if (e.target === $('hd')) $('hd').close(); };
-$('menu').onclick = () => $('menu').setAttribute('aria-expanded', $('nav').classList.toggle('aberto'));
 $('f-ent').min = iso(new Date());
 $('f-ent').onchange = () => { if ($('f-ent').value && (!$('f-sai').value || $('f-sai').value <= $('f-ent').value)) $('f-sai').value = mais($('f-ent').value, 7); contar(); };
 $('f-sai').onchange = contar;
